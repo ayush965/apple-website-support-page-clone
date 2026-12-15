@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Official Apple Support</title>
+  <meta
+    name="description"
+    content="Apple Support is here to help. Learn more about popular topics and find resources that will help you with all of your Apple products."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Global Navigation -->
+  <header class="global-nav" id="globalNav">
+    <nav class="global-nav__inner" aria-label="Global">
+      <a href="#top" class="global-nav__logo" aria-label="Apple">
+        <svg viewBox="0 0 14 44" width="14" height="44" aria-hidden="true" focusable="false">
+          <path
+            d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z"
+            fill="currentColor"
+          />
+        </svg>
+      </a>
+
+      <ul class="global-nav__list" id="navMenuList">
+        <li><button type="button" class="global-nav__link" data-nav="store">Store</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="mac">Mac</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="ipad">iPad</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="iphone">iPhone</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="watch">Watch</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="vision">Vision</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="airpods">AirPods</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="tv">TV &amp; Home</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="entertainment">Entertainment</button></li>
+        <li><button type="button" class="global-nav__link" data-nav="accessories">Accessories</button></li>
+        <li><button type="button" class="global-nav__link is-active" data-nav="support">Support</button></li>
+      </ul>
+
+      <div class="global-nav__actions">
+        <button type="button" class="global-nav__icon-btn" id="navSearchBtn" aria-label="Search support.apple.com">
+          <svg viewBox="0 0 15 44" width="15" height="44" aria-hidden="true">
+            <path
+              d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+
+        <button type="button" class="global-nav__icon-btn" id="navBagBtn" aria-label="Shopping Bag">
+          <svg viewBox="0 0 14 44" width="14" height="44" aria-hidden="true">
+            <path
+              d="m11.3535 16.0283h-1.0205a3.4229 3.4229 0 0 0 -3.333-2.9648 3.4229 3.4229 0 0 0 -3.333 2.9648h-1.0205a2.1184 2.1184 0 0 0 -2.1172 2.1162v7.7155a2.1186 2.1186 0 0 0 2.1172 2.1162h8.707a2.1186 2.1186 0 0 0 2.1172-2.1162v-7.7155a2.1184 2.1184 0 0 0 -2.1172-2.1162zm-4.3535-1.8652a2.3169 2.3169 0 0 1 2.2222 1.8652h-4.4444a2.3169 2.3169 0 0 1 2.2222-1.8652zm5.37 11.6969a1.0182 1.0182 0 0 1 -1.0166 1.0171h-8.707a1.0182 1.0182 0 0 1 -1.0164-1.0171v-7.7155a1.0178 1.0178 0 0 1 1.0166-1.0166h8.707a1.0178 1.0178 0 0 1 1.0164 1.0166z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="global-nav__menu-btn"
+          id="mobileMenuToggle"
+          aria-label="Menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Nav Flyout Panel -->
+    <div class="nav-flyout" id="navFlyout" hidden>
+      <div class="nav-flyout__inner" id="navFlyoutContent"></div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <!-- Mobile Fullscreen Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" hidden>
+    <ul class="mobile-drawer__list">
+      <li><button type="button" class="mobile-drawer__item" data-product="iphone">iPhone</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-product="mac">Mac</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-product="ipad">iPad</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-product="watch">Watch</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-product="vision">Vision</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-product="airpods">AirPods</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-product="tv">TV &amp; Home</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-action="repair">Apple Repair</button></li>
+      <li><button type="button" class="mobile-drawer__item" data-action="billing">Billing &amp; Subscriptions</button></li>
+    </ul>
+  </div>
+
+  <main id="top">
+    <!-- Hero Banner -->
+    <section class="hero" aria-label="Apple Support">
+      <div class="hero__stage" aria-hidden="true">
+        <div class="hero__device hero__device--mac">
+          <div class="mac-screen">
+            <div class="mac-wallpaper"></div>
+          </div>
+          <div class="mac-base"></div>
+        </div>
+
+        <div class="hero__device hero__device--ipad">
+          <div class="ipad-screen"></div>
+        </div>
+
+        <div class="hero__device hero__device--iphone">
+          <div class="iphone-island"></div>
+          <div class="iphone-screen"></div>
+        </div>
+
+        <div class="hero__device hero__device--watch">
+          <div class="watch-band watch-band--top"></div>
+          <div class="watch-body">
+            <div class="watch-dial"></div>
+          </div>
+          <div class="watch-band watch-band--bottom"></div>
+        </div>
+
+        <div class="hero__device hero__device--airpods">
+          <div class="airpods-case">
+            <div class="airpods-lid-line"></div>
+            <div class="airpods-led"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__content container">
+        <h1 class="hero__title">Apple Support</h1>
+      </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="products container" aria-label="Select a product">
+      <ul class="products__grid">
+        <li>
+          <button type="button" class="product-item" data-product="iphone">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <rect x="20" y="6" width="24" height="52" rx="5" fill="#f5f5f7" stroke="#1d1d1f" stroke-width="2" />
+                <rect x="22" y="9" width="20" height="46" rx="3.5" fill="url(#grad-iphone)" />
+                <rect x="28" y="10.5" width="8" height="2" rx="1" fill="#1d1d1f" />
+                <defs>
+                  <linearGradient id="grad-iphone" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#3a8dff" />
+                    <stop offset="55%" stop-color="#6d5dfc" />
+                    <stop offset="100%" stop-color="#ff6b8b" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="product-item__label">iPhone</span>
+          </button>
+        </li>
+
+        <li>
+          <button type="button" class="product-item" data-product="mac">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <rect x="10" y="13" width="44" height="30" rx="3" fill="#1d1d1f" />
+                <rect x="12.5" y="15.5" width="39" height="25" rx="1.5" fill="url(#grad-mac)" />
+                <path d="M5 44h54l-2.5 4.5a2 2 0 0 1-1.7 1H9.2a2 2 0 0 1-1.7-1L5 44z" fill="#d2d2d7" />
+                <rect x="27" y="44" width="10" height="1.8" rx="0.9" fill="#86868b" />
+                <defs>
+                  <linearGradient id="grad-mac" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#0f4c81" />
+                    <stop offset="50%" stop-color="#38b6ff" />
+                    <stop offset="100%" stop-color="#a1e3ff" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="product-item__label">Mac</span>
+          </button>
+        </li>
+
+        <li>
+          <button type="button" class="product-item" data-product="ipad">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <rect x="13" y="8" width="38" height="48" rx="4" fill="#1d1d1f" />
+                <rect x="16" y="11" width="32" height="42" rx="2" fill="url(#grad-ipad)" />
+                <defs>
+                  <linearGradient id="grad-ipad" x1="0" y1="1" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#ff7a59" />
+                    <stop offset="50%" stop-color="#ffbe3d" />
+                    <stop offset="100%" stop-color="#5ac8fa" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="product-item__label">iPad</span>
+          </button>
+        </li>
+
+        <li>
+          <button type="button" class="product-item" data-product="watch">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <rect x="24" y="5" width="16" height="12" rx="3" fill="#86868b" />
+                <rect x="24" y="47" width="16" height="12" rx="3" fill="#86868b" />
+                <rect x="18" y="15" width="28" height="34" rx="7" fill="#1d1d1f" />
+                <rect x="21" y="18" width="22" height="28" rx="5" fill="#000000" />
+                <circle cx="32" cy="32" r="8" fill="none" stroke="#30d158" stroke-width="2.5" stroke-dasharray="38 14" />
+                <circle cx="32" cy="32" r="4.5" fill="none" stroke="#ff375f" stroke-width="2.2" />
+                <rect x="46" y="24" width="2.5" height="6" rx="1" fill="#6e6e73" />
+              </svg>
+            </span>
+            <span class="product-item__label">Watch</span>
+          </button>
+        </li>
+
+        <li>
+          <button type="button" class="product-item" data-product="vision">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <path d="M10 30c0-8 7-13 22-13s22 5 22 13c0 7-4 13-11 13-5 0-8-4-11-4s-6 4-11 4c-7 0-11-6-11-13z" fill="#1d1d1f" stroke="#d2d2d7" stroke-width="2.2" />
+                <path d="M15 28c2-5 9-7 17-7s15 2 17 7" fill="none" stroke="#5ac8fa" stroke-width="1.6" opacity="0.7" />
+                <path d="M8 29h4M52 29h4" stroke="#86868b" stroke-width="4" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span class="product-item__label">Vision</span>
+          </button>
+        </li>
+
+        <li>
+          <button type="button" class="product-item" data-product="airpods">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <rect x="13" y="16" width="38" height="32" rx="12" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2" />
+                <line x1="14" y1="27" x2="50" y2="27" stroke="#d2d2d7" stroke-width="1.5" />
+                <circle cx="32" cy="34" r="1.8" fill="#30d158" />
+                <circle cx="24" cy="22" r="2.2" fill="#86868b" />
+                <circle cx="40" cy="22" r="2.2" fill="#86868b" />
+              </svg>
+            </span>
+            <span class="product-item__label">AirPods</span>
+          </button>
+        </li>
+
+        <li>
+          <button type="button" class="product-item" data-product="tv">
+            <span class="product-item__icon">
+              <svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <rect x="8" y="13" width="48" height="30" rx="2.5" fill="#1d1d1f" />
+                <rect x="10.5" y="15.5" width="43" height="25" rx="1" fill="url(#grad-tv)" />
+                <rect x="26" y="44" width="12" height="3" fill="#86868b" />
+                <rect x="19" y="47" width="26" height="2.2" rx="1.1" fill="#6e6e73" />
+                <defs>
+                  <linearGradient id="grad-tv" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1c1c1e" />
+                    <stop offset="50%" stop-color="#48484a" />
+                    <stop offset="100%" stop-color="#0a84ff" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="product-item__label">TV</span>
+          </button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Quick Action Tiles -->
+    <section class="action-tiles container" aria-label="Popular support actions">
+      <div class="action-tiles__grid">
+        <button type="button" class="action-tile" data-action="password">
+          <span class="action-tile__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44">
+              <circle cx="24" cy="24" r="22" fill="#ffffff" />
+              <path d="M24 14a5 5 0 0 0-5 5v3h10v-3a5 5 0 0 0-5-5zm-7 8v-3a7 7 0 0 1 14 0v3h1.5A2.5 2.5 0 0 1 35 24.5v8a2.5 2.5 0 0 1-2.5 2.5h-17A2.5 2.5 0 0 1 13 32.5v-8A2.5 2.5 0 0 1 15.5 22H17z" fill="#0066cc" />
+              <circle cx="24" cy="28.5" r="2" fill="#ffffff" />
+            </svg>
+          </span>
+          <span class="action-tile__label">Forgot Apple Account password</span>
+        </button>
+
+        <button type="button" class="action-tile" data-action="repair">
+          <span class="action-tile__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44">
+              <circle cx="24" cy="24" r="22" fill="#ffffff" />
+              <path d="M29.8 14.2a6.5 6.5 0 0 0-8.4 8.4l-7.2 7.2a2.2 2.2 0 1 0 3.1 3.1l7.2-7.2a6.5 6.5 0 0 0 8.4-8.4l-3.4 3.4-3.1-3.1 3.4-3.4z" fill="#0066cc" />
+            </svg>
+          </span>
+          <span class="action-tile__label">Apple Repair</span>
+        </button>
+
+        <button type="button" class="action-tile" data-action="billing">
+          <span class="action-tile__icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="44" height="44">
+              <circle cx="24" cy="24" r="22" fill="#ffffff" />
+              <rect x="12" y="16" width="24" height="16" rx="3" fill="#0066cc" />
+              <rect x="12" y="20" width="24" height="3.5" fill="#ffffff" />
+              <rect x="15" y="27" width="7" height="2" rx="1" fill="#ffffff" />
+            </svg>
+          </span>
+          <span class="action-tile__label">Billing and subscriptions</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Search Support Section -->
+    <section class="search-section container" id="searchSection" aria-label="Search for more topics">
+      <h2 class="section-heading">Search for more topics</h2>
+
+      <div class="search-box" id="supportSearchBox">
+        <span class="search-box__icon" aria-hidden="true">
+          <svg viewBox="0 0 20 20" width="18" height="18">
+            <path
+              d="M18.5 17.4l-4.6-4.6a7 7 0 1 0-1.1 1.1l4.6 4.6a.78.78 0 0 0 1.1-1.1zM8.5 14a5.5 5.5 0 1 1 5.5-5.5A5.5 5.5 0 0 1 8.5 14z"
+              fill="currentColor"
+            />
+          </svg>
+        </span>
+        <input
+          type="search"
+          id="supportSearchInput"
+          class="search-box__input"
+          placeholder="Search Support"
+          autocomplete="off"
+          aria-label="Search Support"
+          aria-controls="searchSuggestions"
+          aria-expanded="false"
+        />
+        <button type="button" id="searchClearBtn" class="search-box__clear" aria-label="Clear search" hidden>
+          &times;
+        </button>
+
+        <div class="search-suggestions" id="searchSuggestions" role="listbox" hidden></div>
+      </div>
+
+      <div class="search-pills" aria-label="Suggested topics">
+        <span class="search-pills__label">Popular:</span>
+        <button type="button" class="search-pill" data-query="Apple Account password">Apple Account password</button>
+        <button type="button" class="search-pill" data-query="iPhone battery">iPhone battery</button>
+        <button type="button" class="search-pill" data-query="Subscriptions">Cancel subscription</button>
+        <button type="button" class="search-pill" data-query="iCloud storage">iCloud storage</button>
+      </div>
+    </section>
+
+    <!-- Apple Support on YouTube Feature -->
+    <section class="feature-band container">
+      <div class="card card--youtube">
+        <div class="card__content">
+          <h2 class="card__title">Apple Support on YouTube</h2>
+          <p class="card__text">
+            Check out our official YouTube channel to help you get the most from your Apple devices and services.
+          </p>
+          <a href="#youtube-modal" class="link-arrow" data-modal="youtube">
+            Visit Apple Support on YouTube <span aria-hidden="true">&rsaquo;</span>
+          </a>
+        </div>
+        <div class="card__visual card__visual--youtube" aria-hidden="true">
+          <div class="yt-mockup">
+            <div class="yt-mockup__screen">
+              <div class="yt-play-btn">
+                <svg viewBox="0 0 24 24" width="28" height="28">
+                  <path d="M8 5v14l11-7z" fill="#ffffff" />
+                </svg>
+              </div>
+              <span class="yt-mockup__tag">How to back up your iPhone</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Support Banner -->
+    <section class="feature-band container">
+      <div class="card card--get-support">
+        <div class="card__content">
+          <h2 class="card__title">Get Support</h2>
+          <p class="card__text">
+            Give us a few details and we&rsquo;ll offer the best solution. Connect by phone, chat, email, and more.
+          </p>
+          <div class="card__actions">
+            <button type="button" class="btn-primary" data-modal="get-support">Start now</button>
+          </div>
+        </div>
+        <div class="card__visual card__visual--support-app" aria-hidden="true">
+          <div class="support-app-card">
+            <div class="support-app-card__badge">Apple Support App</div>
+            <div class="support-app-card__row">
+              <span class="dot dot--blue"></span>
+              <span>Chat with an Apple expert</span>
+            </div>
+            <div class="support-app-card__row">
+              <span class="dot dot--green"></span>
+              <span>Schedule an Apple Store visit</span>
+            </div>
+            <div class="support-app-card__row">
+              <span class="dot dot--purple"></span>
+              <span>Manage device repairs</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AppleCare+ and My Support 2-Up Grid -->
+    <section class="feature-band container">
+      <div class="two-up-grid">
+        <article class="card card--stacked">
+          <div class="card__content">
+            <h2 class="card__title">AppleCare+</h2>
+            <p class="card__text">
+              Get unlimited repairs for accidental damage protection, 24/7 priority access to Apple experts, and more.
+            </p>
+            <button type="button" class="link-arrow link-btn" data-modal="applecare">
+              Learn more <span aria-hidden="true">&rsaquo;</span>
+            </button>
+          </div>
+          <div class="card__badge-visual" aria-hidden="true">
+            <span class="applecare-pill">
+              <svg viewBox="0 0 24 24" width="22" height="22">
+                <path
+                  d="M16.36 12.76c-.03-2.66 2.17-3.95 2.27-4.01-1.24-1.81-3.16-2.06-3.84-2.09-1.63-.17-3.19.96-4.02.96-.83 0-2.11-.94-3.47-.91-1.78.03-3.43 1.04-4.34 2.63-1.86 3.22-.47 7.99 1.33 10.6.88 1.28 1.93 2.71 3.31 2.66 1.33-.05 1.83-.86 3.44-.86 1.6 0 2.06.86 3.46.83 1.43-.02 2.33-1.3 3.2-2.58 1.01-1.48 1.43-2.91 1.45-2.99-.03-.02-2.76-1.06-2.79-4.2zM13.73 5.01c.73-.89 1.23-2.12 1.09-3.35-1.06.04-2.34.71-3.1 1.6-.68.78-1.28 2.04-1.12 3.24 1.18.09 2.4-.6 3.13-1.49z"
+                  fill="#ff3b30"
+                />
+              </svg>
+              <span>AppleCare+</span>
+            </span>
+          </div>
+        </article>
+
+        <article class="card card--stacked">
+          <div class="card__content">
+            <h2 class="card__title">My Support</h2>
+            <p class="card__text">
+              Get up-to-date information about your Apple products including coverage, repairs, and much more.
+            </p>
+            <button type="button" class="link-arrow link-btn" data-modal="my-support">
+              Sign in to My Support <span aria-hidden="true">&rsaquo;</span>
+            </button>
+          </div>
+          <div class="card__badge-visual" aria-hidden="true">
+            <div class="mysupport-pill">
+              <span class="mysupport-pill__status">Coverage Active</span>
+              <span class="mysupport-pill__device">MacBook Pro &bull; iPhone 16 Pro</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Counterfeit Parts & Service Programs Info Band -->
+    <section class="info-band">
+      <div class="container">
+        <div class="info-block">
+          <h2 class="info-block__title">Beware of counterfeit parts</h2>
+          <p class="info-block__text">
+            Some counterfeit and third party power adapters and batteries may not be designed properly and could result in
+            safety issues. To ensure you receive a genuine Apple battery during a battery replacement, we recommend
+            visiting an <button type="button" class="inline-link" data-action="repair">Apple Store</button> or
+            <button type="button" class="inline-link" data-action="repair">Apple Authorized Service Provider</button>.
+            If you need a replacement adapter to charge your Apple device, we recommend getting an Apple power adapter.
+          </p>
+          <p class="info-block__text">
+            Also non-genuine replacement displays may have compromised visual quality and may fail to work correctly.
+            Apple-certified screen repairs are performed by trusted experts who use genuine Apple parts.
+          </p>
+        </div>
+
+        <hr class="info-divider" />
+
+        <div class="info-block">
+          <h2 class="info-block__title">Be aware of gift card scams</h2>
+          <p class="info-block__text">
+            Be aware of scams involving Apple Gift Cards, App Store &amp; iTunes Gift Cards, and Apple Store Gift Cards.
+            <button type="button" class="inline-link" data-modal="gift-scams">Learn more about gift card scams &rsaquo;</button>
+          </p>
+        </div>
+
+        <hr class="info-divider" />
+
+        <div class="info-block">
+          <h2 class="info-block__title">Apple Service Programs</h2>
+          <ul class="service-programs">
+            <li><button type="button" class="inline-link" data-modal="service-programs">iPhone 14 Plus Service Program for Rear Camera Issue</button></li>
+            <li><button type="button" class="inline-link" data-modal="service-programs">Apple Watch Series 6 Service Program for Blank Screen Issue</button></li>
+            <li><button type="button" class="inline-link" data-modal="service-programs">iPhone 12 and iPhone 12 Pro Service Program for No Sound Issues</button></li>
+            <li><button type="button" class="inline-link" data-modal="service-programs">15-inch MacBook Pro Battery Recall Program</button></li>
+            <li><button type="button" class="inline-link" data-modal="service-programs">See all programs &rsaquo;</button></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="global-footer" aria-label="Apple Footer">
+    <div class="container">
+      <nav class="footer-breadcrumbs" aria-label="Breadcrumbs">
+        <a href="#top" class="footer-breadcrumbs__logo" aria-label="Apple">
+          <svg viewBox="0 0 14 17" width="14" height="17" aria-hidden="true">
+            <path
+              d="M11.6 9.1c0-2 1.6-3 1.7-3.1-.9-1.4-2.4-1.6-2.9-1.6-1.2-.1-2.4.7-3 .7-.6 0-1.6-.7-2.6-.7-1.3 0-2.6.8-3.3 2-1.4 2.4-.4 6 1 8 .7 1 1.5 2 2.5 2 1 0 1.4-.6 2.6-.6s1.6.6 2.6.6c1.1 0 1.8-1 2.5-2 .8-1.1 1.1-2.2 1.1-2.3-.1 0-2.2-.8-2.2-3zM9.6 3.2c.6-.7.9-1.6.8-2.6-.8 0-1.8.5-2.4 1.2-.5.6-1 1.6-.8 2.5.9.1 1.8-.4 2.4-1.1z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+        <span class="footer-breadcrumbs__sep" aria-hidden="true">&rsaquo;</span>
+        <span class="footer-breadcrumbs__current">Support</span>
+      </nav>
+
+      <div class="footer-directory">
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="false">
+            <span>Product Support</span>
+            <span class="footer-col__plus" aria-hidden="true">+</span>
+          </button>
+          <ul class="footer-col__list">
+            <li><button type="button" class="footer-link" data-product="iphone">iPhone</button></li>
+            <li><button type="button" class="footer-link" data-product="mac">Mac</button></li>
+            <li><button type="button" class="footer-link" data-product="ipad">iPad</button></li>
+            <li><button type="button" class="footer-link" data-product="watch">Watch</button></li>
+            <li><button type="button" class="footer-link" data-product="vision">Apple Vision Pro</button></li>
+            <li><button type="button" class="footer-link" data-product="airpods">AirPods</button></li>
+            <li><button type="button" class="footer-link" data-product="tv">TV</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="false">
+            <span>Service and Repair</span>
+            <span class="footer-col__plus" aria-hidden="true">+</span>
+          </button>
+          <ul class="footer-col__list">
+            <li><button type="button" class="footer-link" data-action="repair">Apple Repair Options</button></li>
+            <li><button type="button" class="footer-link" data-modal="service-programs">Service and Repair Information</button></li>
+            <li><button type="button" class="footer-link" data-modal="applecare">AppleCare Products</button></li>
+            <li><button type="button" class="footer-link" data-modal="my-support">Hardware Warranties</button></li>
+            <li><button type="button" class="footer-link" data-modal="service-programs">Software License Agreements</button></li>
+            <li><button type="button" class="footer-link" data-modal="get-support">Complimentary Support</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="false">
+            <span>Resources</span>
+            <span class="footer-col__plus" aria-hidden="true">+</span>
+          </button>
+          <ul class="footer-col__list">
+            <li><button type="button" class="footer-link" data-modal="my-support">My Support</button></li>
+            <li><button type="button" class="footer-link" data-query="Apple software updates">Downloads</button></li>
+            <li><button type="button" class="footer-link" data-query="User guides">Manuals</button></li>
+            <li><button type="button" class="footer-link" data-query="Tech specs">Tech Specs</button></li>
+            <li><button type="button" class="footer-link" data-query="Accessibility">Accessibility</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col__heading" aria-expanded="false">
+            <span>Connect</span>
+            <span class="footer-col__plus" aria-hidden="true">+</span>
+          </button>
+          <ul class="footer-col__list">
+            <li><button type="button" class="footer-link" data-modal="get-support">Contact Us</button></li>
+            <li><button type="button" class="footer-link" data-modal="get-support">Phone Numbers</button></li>
+            <li><button type="button" class="footer-link" data-modal="get-support">Support App</button></li>
+            <li><button type="button" class="footer-link" data-modal="youtube">Apple Support Community</button></li>
+            <li><button type="button" class="footer-link" data-modal="youtube">Apple Support on X</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <p class="footer-base__shop">
+          More ways to shop: <a href="#top">Find an Apple Store</a> or <a href="#top">other retailer</a> near you.
+          Or call 1-800-MY-APPLE.
+        </p>
+        <div class="footer-base__legal">
+          <p class="footer-base__copy">Copyright &copy; 2026 Apple Inc. All rights reserved.</p>
+          <ul class="footer-base__links">
+            <li><a href="#top">Privacy Policy</a></li>
+            <li><a href="#top">Terms of Use</a></li>
+            <li><a href="#top">Sales and Refunds</a></li>
+            <li><a href="#top">Legal</a></li>
+            <li><a href="#top">Site Map</a></li>
+          </ul>
+          <a href="#top" class="footer-base__locale">United States</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Support Detail Modal -->
+  <div class="modal" id="supportModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal__body" id="modalBody">
+        <p class="modal__eyebrow" id="modalEyebrow"></p>
+        <h2 class="modal__title" id="modalTitle"></h2>
+        <p class="modal__description" id="modalDescription"></p>
+        <ul class="modal__list" id="modalList"></ul>
+        <div class="modal__footer" id="modalFooter"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

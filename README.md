@@ -31,18 +31,3 @@ Open `index.html` directly in any browser, or serve it with a local static serve
 npx serve .
 ```
 
-## Upload to GitHub & Deploy on GitHub Pages
-
-1. Initialize Git and commit your files:
-   ```bash
-   git init
-   git add .
-   git commit -m "Add Apple Support front-end clone"
-   ```
-2. Create a new repository on GitHub, then push:
-   ```bash
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo>.git
-   git push -u origin main
-   ```
-3. To host it live for free, go to **Settings → Pages** in your GitHub repository, set **Source** to **Deploy from a branch**, select `main` and `/ (root)`, and click **Save**.

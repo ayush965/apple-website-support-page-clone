@@ -27,7 +27,5 @@ apple-clone/
 
 Open `index.html` directly in any browser, or serve it with a local static server:
 
-```bash
-npx serve .
-```
+
 
